@@ -1,0 +1,15 @@
+==================================================
+🌐 中英文翻譯對照表
+==================================================
+
+'🎮 遊戲開始！所有央行行長就位' -> '🎮 Game Started! All Central Bank Governors in Position'
+'🛢️ 國際油價{direction}${abs(value):.1f} (${old_price:.1f}→${self.global_oil_price:.1f})' -> '[NEED_TRANSLATION] 🛢️ 國際油價{direction}${abs(value):.1f} (${old_price:.1f}→${self.global_oil_price:.1f})'
+'📅 進入第{self.current_quarter}季' -> '📅 Entering Quarter {self.current_quarter}'
+'🇺🇸 美國通膨外溢：向全球傳導{spillover_effect:.1f}%通膨壓力' -> '[NEED_TRANSLATION] 🇺🇸 USAInflation外溢：向全球傳導{spillover_effect:.1f}%Inflation壓力'
+'🇨🇳 China商業間諜：從{best_gdp_country[' -> '[NEED_TRANSLATION] 🇨🇳 China商業間諜：從{best_gdp_country['
+'🇯🇵 日本精密製造：持續技術進步，經濟穩定成長' -> '[NEED_TRANSLATION] 🇯🇵 Japan精密製造：持續技術進步，經濟穩定成長'
+'🇧🇷 巴西：大宗商品價格上漲，經濟受益' -> '[NEED_TRANSLATION] 🇧🇷 Brazil：大宗商品價格上漲，經濟受益'
+'🇧🇷 巴西：大宗商品價格下跌，經濟受損' -> '[NEED_TRANSLATION] 🇧🇷 Brazil：大宗商品價格下跌，經濟受損'
+'🇸🇦 沙烏地：油價變動{effect_size}{direction}經濟（{dependency_desc}）' -> '[NEED_TRANSLATION] 🇸🇦 沙烏地：油價變動{effect_size}{direction}經濟（{dependency_desc}）'
+'💥 {country_name}股市泡沫破裂！報酬率從+{original_return:.1f}%暴跌至{new_return:+.1f}%，經濟陷入衰退' -> '[NEED_TRANSLATION] 💥 {country_name}Stock Market Bubble Burst！報酬率從+{original_return:.1f}%暴跌to {new_return:+.1f}%，經濟陷入衰退'
+'🚨 United States對{target_player[' -> '[NEED_TRANSLATION] 🚨 United States對{target_player['

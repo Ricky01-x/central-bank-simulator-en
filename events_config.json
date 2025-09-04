@@ -1,0 +1,1169 @@
+{
+  "globalEvents": {
+    "good": [
+      {
+        "name": "Energy Technology Breakthrough",
+        "description": "Global scientists jointly develop revolutionary clean energy technology, significantly reducing energy costs",
+        "effects": {
+          "gdp": 1.5,
+          "confidence": 15,
+          "inflation": -0.8,
+          "global_oil_price": -10
+        }
+      },
+      {
+        "name": "A Major Economies Sign New Global Trade Agreement, Significantly Lowering Trade Barriers",
+        "description": "Major Economies Sign New Global Trade Agreement, Significantly Lowering Trade Barriers",
+        "effects": {
+          "gdp": 2.0,
+          "confidence": 12,
+          "inflation": -0.5
+        }
+      },
+      {
+        "name": "Consensus on Sustainable Development",
+        "description": "Unprecedented consensus among nations on sustainable development goals, launching large-scale green investments",
+        "effects": {
+          "gdp": 1.2,
+          "confidence": 18,
+          "deficit": -0.5
+        }
+      },
+      {
+        "name": "Breakthrough in Medical Technology",
+        "description": "Global cooperation has developed a new treatment for major diseases, improving global health standards",
+        "effects": {
+          "gdp": 1.0,
+          "confidence": 20,
+          "unemployment": -0.3
+        }
+      },
+      {
+        "name": "Space Exploration Successful",
+        "description": "Major Breakthrough in International Space Cooperation, Ushering in a New Era of Space Economy",
+        "effects": {
+          "gdp": 1.3,
+          "confidence": 15
+        }
+      },
+      {
+        "name": "Widespread Adoption of Artificial Intelligence",
+        "description": "AI technology is widely adopted, significantly improving global productivity.",
+        "effects": {
+          "gdp": 2.2,
+          "confidence": 10,
+          "unemployment": 0.5,
+          "inflation": -1.0
+        }
+      }
+    ],
+    "bad": [
+      {
+        "name": "Global Pandemic Outbreak",
+        "description": "A new infectious disease has spread globally, with countries implementing lockdown measures.",
+        "effects": {
+          "gdp": -3.0,
+          "confidence": -25,
+          "unemployment": 1.5,
+          "deficit": 2.0
+        }
+      },
+      {
+        "name": "Global Financial Crisis",
+        "description": "Major Financial Centers Experience Systemic Risk, Global Stocks Plummet",
+        "effects": {
+          "gdp": -4.0,
+          "confidence": -35,
+          "unemployment": 2.0,
+          "deficit": 3.0,
+          "global_oil_price": -12
+        }
+      },
+      {
+        "name": "International Conflict Erupts",
+        "description": "Military conflict between major powers, severe disruption to global supply chains",
+        "effects": {
+          "gdp": -2.5,
+          "confidence": -30,
+          "inflation": 2.0,
+          "deficit": 2.5,
+          "global_oil_price": 12
+        }
+      },
+      {
+        "name": "Trade Barriers Resurrected",
+        "description": "Major economies rebuilding trade barriers, surging protectionism",
+        "effects": {
+          "gdp": -1.8,
+          "confidence": -15,
+          "inflation": 1.2,
+          "global_oil_price": 6
+        }
+      },
+      {
+        "name": "Climate Disaster",
+        "description": "Extreme Weather Events Ravage Global Agriculture and Infrastructure",
+        "effects": {
+          "gdp": -2.0,
+          "confidence": -20,
+          "inflation": 1.5,
+          "deficit": 1.5,
+          "global_oil_price": 8
+        }
+      },
+      {
+        "name": "Cybersecurity Crisis",
+        "description": "Massive Cyberattack Crippling Critical Global Infrastructure",
+        "effects": {
+          "gdp": -1.5,
+          "confidence": -18,
+          "deficit": 1.0
+        }
+      },
+      {
+        "name": "Energy Crisis",
+        "description": "Supply Disruption in Major Energy Production Regions, Global Energy Prices Soar",
+        "effects": {
+          "gdp": -2.2,
+          "confidence": -22,
+          "inflation": 2.5,
+          "global_oil_price": 15
+        }
+      }
+    ]
+  },
+  "countryEvents": {
+    "China": {
+      "goodNewsRatio": 0.25,
+      "events": {
+        "good": [
+          {
+            "name": "Technological Breakthrough",
+            "description": "Achieved Breakthrough in Critical Technologies, Boosting International Competitiveness",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 10
+            },
+            "globalEffects": {
+              "gdp": 0.5
+            }
+          },
+          {
+            "name": "Successful Theft of Trade Secrets",
+            "description": "Obtained advanced technology through various channels, shortening R&D time.",
+            "effects": {
+              "gdp": 1.5
+            },
+            "globalEffects": {
+              "gdp": -0.5
+            }
+          },
+          {
+            "name": "Significant progress on the Belt and Road Initiative",
+            "description": "Belt and Road Initiative makes major progress, international influence increased",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 8
+            }
+          },
+          {
+            "name": "Successful digital payment technology export",
+            "description": "Successful Export of Digital Payment Technology, Enhancing FinTech Capabilities",
+            "effects": {
+              "gdp": 1.0,
+              "inflation": -0.3
+            }
+          },
+          {
+            "name": "Explosive export of new energy vehicles",
+            "description": "New Energy Vehicles Hugely Successful in Global Markets, Exports Surging",
+            "effects": {
+              "gdp": 1.5,
+              "unemployment": -0.5
+            }
+          },
+          {
+            "name": "Successfully Attracted Foreign Investment",
+            "description": "Policy Adjustment Successfully Attracts Massive Foreign Direct Investment",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 8
+            }
+          },
+          {
+            "name": "New Real Estate Model Successful",
+            "description": "Successful real estate market reform, establishing a sustainable development model",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 12,
+              "deficit": -1.0
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Government Housing Regulation Policy",
+            "description": "Strict real estate control policies have severely impacted the real estate industry.",
+            "effects": {
+              "gdp": -2.0,
+              "confidence": -15,
+              "unemployment": 1.0
+            }
+          },
+          {
+            "name": "Subjected to Anti-dumping Tariffs",
+            "description": "Major trading partners impose anti-dumping duties on Chinese products",
+            "effects": {
+              "gdp": -1.5,
+              "inflation": 1.0,
+              "confidence": -8
+            }
+          },
+          {
+            "name": "Rampant domestic fraud",
+            "description": "Frequent fraud cases, severely damaging social trust.",
+            "effects": {
+              "confidence": -20,
+              "gdp": -0.5
+            }
+          },
+          {
+            "name": "Widespread prevalence of lying flat among the youth",
+            "description": "Declining labor participation rate",
+            "effects": {
+              "gdp": -1.0,
+              "unemployment": 0.8,
+              "confidence": -12
+            }
+          },
+          {
+            "name": "Bursting of the real estate bubble",
+            "description": "Real estate market collapse triggers systemic financial risks",
+            "effects": {
+              "gdp": -3.0,
+              "confidence": -25,
+              "deficit": 2.0
+            }
+          },
+          {
+            "name": "Municipal Debt Crisis",
+            "description": "Local government debt default, triggering a fiscal crisis",
+            "effects": {
+              "deficit": 3.0,
+              "confidence": -15,
+              "gdp": -1.0
+            }
+          },
+          {
+            "name": "Environmental protection production cut policy",
+            "description": "Strict Environmental Policies Lead to Widespread Factory Shutdowns",
+            "effects": {
+              "gdp": -1.5,
+              "unemployment": 0.5,
+              "inflation": 0.8
+            }
+          },
+          {
+            "name": "Sanctions from trade partners.",
+            "description": "Major Trade Partner Imposes Economic Sanctions",
+            "effects": {
+              "gdp": -2.0,
+              "inflation": 1.5,
+              "confidence": -10
+            }
+          },
+          {
+            "name": "Accelerating Population Aging",
+            "description": "Worsening population aging problem, labor shortage",
+            "effects": {
+              "gdp": -0.8,
+              "deficit": 1.5
+            }
+          }
+        ]
+      }
+    },
+    "Japan": {
+      "goodNewsRatio": 0.75,
+      "events": {
+        "good": [
+          {
+            "name": "Significant increase in tourism",
+            "description": "Record-breaking Foreign Visitor Arrivals, Thriving Tourism",
+            "effects": {
+              "gdp": 1.5,
+              "inflation": 0.8,
+              "confidence": 10
+            }
+          },
+          {
+            "name": "Successful Olympic Games Boost International Image and Economic Benefits",
+            "description": "Successful Olympic Games Boost International Image and Economic Benefits",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 20,
+              "inflation": 1.0
+            }
+          },
+          {
+            "name": "Massive Influx of Investment Immigrants",
+            "description": "Successful immigration policy attracts high-skilled migrants",
+            "effects": {
+              "gdp": 1.0,
+              "unemployment": -0.8,
+              "confidence": 8
+            }
+          },
+          {
+            "name": "Yen Depreciation Boosts Exports",
+            "description": "Yen depreciation boosts export competitiveness, reviving the manufacturing sector",
+            "effects": {
+              "gdp": 1.8,
+              "inflation": 1.2,
+              "unemployment": -0.5
+            }
+          },
+          {
+            "name": "Successful export of robot technology",
+            "description": "Advanced robotics technology has been a great success in the international market.",
+            "effects": {
+              "gdp": 1.5,
+              "confidence": 12
+            }
+          },
+          {
+            "name": "Explosive global export of anime and manga culture",
+            "description": "Japanese anime culture continues to expand its global influence",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 15,
+              "inflation": 0.5
+            }
+          },
+          {
+            "name": "Successful Commercialization of Hydrogen Technology",
+            "description": "Hydrogen Technology Achieves Commercial Breakthrough, Leading Energy Transformation",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 18
+            },
+            "globalEffects": {
+              "inflation": -0.2
+            }
+          },
+          {
+            "name": "Innovative Model for Aging Society",
+            "description": "Successful development of innovative solutions for an aging society.",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 20,
+              "unemployment": -1.0
+            }
+          },
+          {
+            "name": "Japan's Culinary Art Granted World Heritage Status",
+            "description": "Japanese Cuisine Successfully Applies for UNESCO World Heritage",
+            "effects": {
+              "confidence": 10,
+              "gdp": 0.5
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Earthquake Disaster",
+            "description": "Major casualties and economic losses caused by a severe earthquake",
+            "effects": {
+              "gdp": -2.5,
+              "confidence": -20,
+              "deficit": 3.0
+            }
+          },
+          {
+            "name": "Tsunami Attack",
+            "description": "Tsunami struck coastal areas, causing severe damage.",
+            "effects": {
+              "gdp": -3.0,
+              "confidence": -25,
+              "deficit": 4.0
+            }
+          },
+          {
+            "name": "Nuclear Disaster",
+            "description": "Nuclear Power Plant Safety Incident, Sparking National Panic",
+            "effects": {
+              "confidence": -30,
+              "gdp": -2.0,
+              "inflation": 1.5
+            }
+          },
+          {
+            "name": "Severe Aging, Surging Long-term Care Demand",
+            "description": "Accelerating population aging and surging demand for long-term care",
+            "effects": {
+              "deficit": 2.5,
+              "gdp": -1.0,
+              "confidence": -10
+            }
+          },
+          {
+            "name": "Massive Outbreak of Disease Affecting Black Wagyu Cattle",
+            "description": "Foot-and-mouth disease and other diseases have led to the massive death of high-quality cattle",
+            "effects": {
+              "gdp": -1.2,
+              "confidence": -8,
+              "inflation": 0.5
+            }
+          },
+          {
+            "name": "Rising anti-Japanese sentiment in China, sharp decline in tourism",
+            "description": "Deterioration of Sino-Japanese Relations, Significant Decline in Chinese Tourists",
+            "effects": {
+              "gdp": -1.5,
+              "confidence": -12,
+              "unemployment": 0.3
+            }
+          },
+          {
+            "name": "Worsening problem of declining birth rate",
+            "description": "Declining Birth Rate, Severe Future Labor Shortage",
+            "effects": {
+              "gdp": -0.8,
+              "confidence": -15
+            }
+          },
+          {
+            "name": "Corporate Relocation to Southeast Asia",
+            "description": "Manufacturing companies massively relocate to Southeast Asia with lower costs",
+            "effects": {
+              "gdp": -1.8,
+              "unemployment": 1.0,
+              "confidence": -10
+            }
+          },
+          {
+            "name": "Yen overappreciation hurts exports.",
+            "description": "Yen surges sharply, weakening export competitiveness",
+            "effects": {
+              "gdp": -2.0,
+              "unemployment": 0.8,
+              "inflation": -0.5
+            }
+          },
+          {
+            "name": "Fukushima nuclear wastewater controversy expands",
+            "description": "Radioactive Water Discharge Controversy Escalates, Damaging International Image",
+            "effects": {
+              "confidence": -18,
+              "gdp": -1.0
+            }
+          },
+          {
+            "name": "Declining competitiveness of traditional manufacturing",
+            "description": "Facing competition from emerging economies, traditional manufacturing declines.",
+            "effects": {
+              "gdp": -1.5,
+              "unemployment": 0.5,
+              "confidence": -8
+            }
+          }
+        ]
+      }
+    },
+    "United States": {
+      "goodNewsRatio": 0.6,
+      "events": {
+        "good": [
+          {
+            "name": "Developed revolutionary electronic products",
+            "description": "Tech giants in Silicon Valley launch groundbreaking electronic products, leading the global technology trend",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 15
+            },
+            "globalEffects": {
+              "gdp": 0.3
+            }
+          },
+          {
+            "name": "U.S. stocks continue to hit new highs",
+            "description": "Soaring Stock Market Attracting Global Capital Inflows",
+            "effects": {
+              "confidence": 20,
+              "gdp": 1.5
+            }
+          },
+          {
+            "name": "Major Victory in the War on Terror",
+            "description": "Achieve decisive victory in the war on terror, boosting international prestige",
+            "effects": {
+              "confidence": 18,
+              "deficit": -1.0
+            }
+          },
+          {
+            "name": "Major Shale Oil Discovery",
+            "description": "Discovered Large Shale Oil Fields, Achieved Energy Independence",
+            "effects": {
+              "gdp": 1.8,
+              "inflation": -1.0,
+              "global_oil_price": -8
+            }
+          },
+          {
+            "name": "Breakthrough in Space Exploration",
+            "description": "NASA achieves major breakthroughs in space exploration",
+            "effects": {
+              "confidence": 25,
+              "gdp": 1.0
+            }
+          },
+          {
+            "name": "Silicon Valley Unicorn Outbreak",
+            "description": "Thriving startup ecosystem in Silicon Valley, strengthening the innovation ecosystem",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 12
+            },
+            "globalEffects": {
+              "gdp": 0.2
+            }
+          },
+          {
+            "name": "Hollywood Blockbuster Global Success",
+            "description": "Hollywood Movies Achieve Global Market Success, Expanding Cultural Influence",
+            "effects": {
+              "gdp": 1.0,
+              "confidence": 10
+            }
+          },
+          {
+            "name": "Appreciation of the U.S. Dollar attracts capital inflows",
+            "description": "Strong US dollar attracting global capital inflows",
+            "effects": {
+              "inflation": -0.8,
+              "confidence": 8
+            }
+          },
+          {
+            "name": "Breakthrough in medical technology",
+            "description": "Major Breakthrough in Medical Technology",
+            "effects": {
+              "gdp": 1.5,
+              "confidence": 20
+            },
+            "globalEffects": {
+              "confidence": 5
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Terrorist Attack",
+            "description": "Major Domestic Terrorist Attack, Society in Panic",
+            "effects": {
+              "confidence": -25,
+              "gdp": -1.5,
+              "deficit": 2.0
+            }
+          },
+          {
+            "name": "Assassination Attempt on President Foiled",
+            "description": "Attempted Assassination of the President, Shaking the Political System",
+            "effects": {
+              "confidence": -30,
+              "gdp": -2.0
+            }
+          },
+          {
+            "name": "Intensifying Political Polarization",
+            "description": "Severe political polarization during election period, increased policy uncertainty",
+            "effects": {
+              "confidence": -15,
+              "gdp": -1.0
+            }
+          },
+          {
+            "name": "Financial market collapse",
+            "description": "Wall Street financial market collapse, triggering global chain reactions.",
+            "effects": {
+              "gdp": -3.0,
+              "confidence": -35
+            },
+            "globalEffects": {
+              "gdp": -1.0
+            }
+          },
+          {
+            "name": "Natural Disaster (Hurricane/Wildfire)",
+            "description": "Massive Hurricane/Wildfire Causes Devastating Losses",
+            "effects": {
+              "gdp": -2.0,
+              "deficit": 2.5,
+              "confidence": -12
+            }
+          },
+          {
+            "name": "Racial Unrest Incident",
+            "description": "Racial Conflicts Trigger Massive Unrest",
+            "effects": {
+              "confidence": -20,
+              "gdp": -1.5
+            }
+          },
+          {
+            "name": "Electric Vehicles encounter strong competition from China",
+            "description": "U.S. EV Industry Faces Fierce Competition from Chinese Firms",
+            "effects": {
+              "gdp": -1.5,
+              "confidence": -10
+            }
+          },
+          {
+            "name": "NASA Rocket Launch Failure",
+            "description": "Failure of Important Space Mission, Setback in Space Competition Position",
+            "effects": {
+              "confidence": -12,
+              "gdp": -0.8
+            }
+          },
+          {
+            "name": "Silicon Valley tech bubble burst",
+            "description": "Tech Bubble Bursts, Disrupting Startup Ecosystem",
+            "effects": {
+              "gdp": -2.5,
+              "confidence": -20,
+              "unemployment": 0.8
+            }
+          },
+          {
+            "name": "Serious infrastructure aging",
+            "description": "Worsening infrastructure aging problem, declining competitiveness",
+            "effects": {
+              "gdp": -1.2,
+              "deficit": 1.5
+            }
+          },
+          {
+            "name": "Healthcare System Crisis",
+            "description": "Healthcare System Facing Financial Crisis",
+            "effects": {
+              "deficit": 2.0,
+              "confidence": -15
+            }
+          },
+          {
+            "name": "Frequent Shooting Incidents",
+            "description": "Frequent mass shootings, heightened social unrest",
+            "effects": {
+              "confidence": -18,
+              "gdp": -0.5
+            }
+          }
+        ]
+      }
+    },
+    "Taiwan": {
+      "goodNewsRatio": 0.5,
+      "events": {
+        "good": [
+          {
+            "name": "Develop New Semiconductor",
+            "description": "Companies like TSMC Successfully Developed New Generation Semiconductor Processes",
+            "effects": {
+              "gdp": 2.5,
+              "confidence": 15
+            },
+            "globalEffects": {
+              "gdp": 0.3
+            }
+          },
+          {
+            "name": "Breakthrough in Scientific Research",
+            "description": "Major breakthroughs in key technological domains, enhancing industrial competitiveness.",
+            "effects": {
+              "gdp": 1.8,
+              "confidence": 12
+            }
+          },
+          {
+            "name": "Promote Ten Major Constructions",
+            "description": "New Decade-Long Construction Plan Launched, Infrastructure Greatly Improved",
+            "effects": {
+              "gdp": 1.5,
+              "unemployment": -0.8,
+              "deficit": 1.0
+            }
+          },
+          {
+            "name": "Importing foreign labor to increase production capacity",
+            "description": "Successfully introduce foreign workers, solve labor shortage",
+            "effects": {
+              "gdp": 1.2,
+              "unemployment": -0.5
+            }
+          },
+          {
+            "name": "Signing International Trade Partners",
+            "description": "Signed Trade Agreement with Key Partner",
+            "effects": {
+              "gdp": 1.3,
+              "confidence": 10
+            }
+          },
+          {
+            "name": "US Aid Increased",
+            "description": "U.S. Increases Military and Economic Assistance to Taiwan",
+            "effects": {
+              "confidence": 20,
+              "deficit": -1.5
+            }
+          },
+          {
+            "name": "Major breakthrough in the biotech industry",
+            "description": "Taiwan Biotech Industry Achieves Major Breakthrough in New Drug R&D",
+            "effects": {
+              "gdp": 1.6,
+              "confidence": 18
+            }
+          },
+          {
+            "name": "Tourism Recovery",
+            "description": "Post-Pandemic Tourism Industry Strong Recovery, Significant Increase in International Visitors",
+            "effects": {
+              "gdp": 1.4,
+              "unemployment": -0.6,
+              "confidence": 8
+            }
+          },
+          {
+            "name": "Green Technology Export Success",
+            "description": "Solar and Wind Power Technology Successfully Exported to International Market",
+            "effects": {
+              "gdp": 1.3,
+              "confidence": 10
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Geopolitical Tensions",
+            "description": "Cross-strait relations escalate, undermining international investment confidence",
+            "effects": {
+              "confidence": -25,
+              "gdp": -1.8
+            }
+          },
+          {
+            "name": "Domestic political division, parliament suspended",
+            "description": "Political Infighting Paralyzes Legislature, Policies Stalled",
+            "effects": {
+              "confidence": -20,
+              "gdp": -1.2
+            }
+          },
+          {
+            "name": "Food Safety Crisis",
+            "description": "A major food safety incident has broken out, severely damaging public confidence.",
+            "effects": {
+              "confidence": -15,
+              "gdp": -0.8
+            }
+          },
+          {
+            "name": "Major Industrial Accident",
+            "description": "Major Industrial Accident in Science Park, Damaging Industry Image",
+            "effects": {
+              "gdp": -1.5,
+              "confidence": -18,
+              "unemployment": 0.3
+            }
+          },
+          {
+            "name": "Frequent Financial Fraud Incidents",
+            "description": "Frequent Financial Fraud Cases, Declining Social Trust",
+            "effects": {
+              "confidence": -12,
+              "gdp": -0.6
+            }
+          },
+          {
+            "name": "Talent Outflow in Semiconductor Industry",
+            "description": "Brain Drain of Critical Talents to Overseas",
+            "effects": {
+              "gdp": -1.3,
+              "confidence": -10
+            }
+          },
+          {
+            "name": "Earthquake Disaster",
+            "description": "Severe Earthquake Causes Significant Losses, High-tech Industry Impacted",
+            "effects": {
+              "gdp": -2.0,
+              "confidence": -15,
+              "deficit": 2.0
+            }
+          },
+          {
+            "name": "Water and Electricity Crisis",
+            "description": "Unstable power and water supply impacting manufacturing production",
+            "effects": {
+              "gdp": -1.4,
+              "confidence": -12,
+              "inflation": 0.8
+            }
+          },
+          {
+            "name": "Declining Birth Rate Intensifies",
+            "description": "Persistent deterioration of population aging and low birth rate issues.",
+            "effects": {
+              "gdp": -0.8,
+              "deficit": 1.2,
+              "confidence": -8
+            }
+          }
+        ]
+      }
+    },
+    "Saudi Arabia": {
+      "goodNewsRatio": 0.6,
+      "events": {
+        "good": [
+          {
+            "name": "Successful economic transformation",
+            "description": "2030 Vision Plan makes major progress, economic diversification successful",
+            "effects": {
+              "gdp": 2.2,
+              "confidence": 20,
+              "unemployment": -1.0
+            }
+          },
+          {
+            "name": "Signed a trade treaty with a foreign country",
+            "description": "Signed Major Trade and Investment Agreements with Key Economic Powers",
+            "effects": {
+              "gdp": 1.5,
+              "confidence": 12
+            }
+          },
+          {
+            "name": "Tourism Industry Thrives",
+            "description": "Mega-projects like NEOM attract International Tourists",
+            "effects": {
+              "gdp": 1.8,
+              "confidence": 15,
+              "unemployment": -0.8
+            }
+          },
+          {
+            "name": "Agricultural technology innovation, food production surges.",
+            "description": "Breakthrough in desert agriculture technology, achieving food self-sufficiency",
+            "effects": {
+              "gdp": 1.3,
+              "confidence": 18,
+              "inflation": -0.8
+            }
+          },
+          {
+            "name": "New Administration Enjoys Wide Public Favor",
+            "description": "Policy Reform Gains Widespread Public Support, Maintaining Social Stability",
+            "effects": {
+              "confidence": 25,
+              "gdp": 1.0
+            }
+          },
+          {
+            "name": "Green Hydrogen Technology Leading Globally",
+            "description": "Leading the world in green hydrogen technology, becoming a new energy superpower",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 16
+            },
+            "globalEffects": {
+              "inflation": -0.3
+            }
+          },
+          {
+            "name": "Successful investment of sovereign wealth funds",
+            "description": "Public Investment Fund Earns Substantial Returns on Overseas Investments",
+            "effects": {
+              "gdp": 1.4,
+              "confidence": 10,
+              "deficit": -2.0
+            }
+          },
+          {
+            "name": "Surge in Oil Prices",
+            "description": "Global Oil Price Surge, Significant Increase in Petroleum Revenue",
+            "effects": {
+              "gdp": 2.5,
+              "confidence": 15,
+              "deficit": -3.0,
+              "global_oil_price": 15
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Extreme weather deterioration, increased desertification",
+            "description": "Climate Change Leads to Extreme Heatwaves, Damaging Agriculture and Infrastructure",
+            "effects": {
+              "gdp": -1.5,
+              "confidence": -12,
+              "inflation": 1.0
+            }
+          },
+          {
+            "name": "Sovereign wealth fund investment failures.",
+            "description": "Failure of major overseas investment projects leads to significant losses",
+            "effects": {
+              "gdp": -2.0,
+              "confidence": -18,
+              "deficit": 2.5
+            }
+          },
+          {
+            "name": "Domestic Protests",
+            "description": "Economic reforms trigger social unrest, leading to protests",
+            "effects": {
+              "confidence": -20,
+              "gdp": -1.2
+            }
+          },
+          {
+            "name": "Deepening Conflicts with Western Countries",
+            "description": "Human Rights Issue Leads to Deteriorating Relations with Western Countries",
+            "effects": {
+              "confidence": -15,
+              "gdp": -1.3
+            }
+          },
+          {
+            "name": "Resurgence of Middle East Conflicts",
+            "description": "Regional military conflicts escalate, geopolitical risks rise.",
+            "effects": {
+              "gdp": -2.2,
+              "confidence": -25,
+              "deficit": 2.0,
+              "global_oil_price": 14
+            }
+          },
+          {
+            "name": "Plummeting Oil Prices",
+            "description": "Plummeting Global Oil Prices, Slashing Government Revenues",
+            "effects": {
+              "gdp": -3.0,
+              "confidence": -20,
+              "deficit": 4.0,
+              "global_oil_price": -15
+            }
+          },
+          {
+            "name": "Rising Youth Unemployment Rate",
+            "description": "Insufficient job opportunities for youth during economic transformation",
+            "effects": {
+              "unemployment": 1.5,
+              "confidence": -15,
+              "gdp": -1.0
+            }
+          },
+          {
+            "name": "Infrastructure Project Delay",
+            "description": "Major infrastructure project significantly behind schedule.",
+            "effects": {
+              "confidence": -12,
+              "gdp": -1.1,
+              "deficit": 1.5
+            }
+          },
+          {
+            "name": "Water resource crisis",
+            "description": "Severe Freshwater Shortage, Skyrocketing Desalination Costs",
+            "effects": {
+              "gdp": -1.3,
+              "inflation": 1.2,
+              "confidence": -10
+            }
+          }
+        ]
+      }
+    },
+    "Brazil": {
+      "goodNewsRatio": 0.55,
+      "events": {
+        "good": [
+          {
+            "name": "Agricultural Technology Advancement",
+            "description": "Significant Agricultural Technology Improvement, Crop Yield at Historic High",
+            "effects": {
+              "gdp": 1.8,
+              "confidence": 12,
+              "inflation": -0.8
+            }
+          },
+          {
+            "name": "Increase Carbon Credit Sales",
+            "description": "Profitable Amazon Carbon Credit Trading",
+            "effects": {
+              "gdp": 1.2,
+              "confidence": 15,
+              "deficit": -1.5
+            }
+          },
+          {
+            "name": "Successfully Host Olympic Games",
+            "description": "Successful hosting of the Olympics, significantly enhancing national image",
+            "effects": {
+              "gdp": 2.0,
+              "confidence": 25,
+              "deficit": 1.0
+            }
+          },
+          {
+            "name": "Apprehended a major drug lord, assets confiscated",
+            "description": "Successfully cracked down on drug cartels, seized a large amount of illegal assets",
+            "effects": {
+              "confidence": 18,
+              "gdp": 0.8,
+              "deficit": -2.0
+            }
+          },
+          {
+            "name": "Global food demand on the rise",
+            "description": "Global food shortage has driven up agricultural product prices",
+            "effects": {
+              "gdp": 2.2,
+              "confidence": 10,
+              "inflation": 0.5
+            }
+          },
+          {
+            "name": "Breakthrough in Renewable Energy Technologies",
+            "description": "Breakthroughs in solar and bioenergy technologies",
+            "effects": {
+              "gdp": 1.6,
+              "confidence": 14
+            }
+          },
+          {
+            "name": "Regional Trade Agreement Upgrade",
+            "description": "South American Trade Pact Upgraded, Regional Economic Integration Deepened",
+            "effects": {
+              "gdp": 1.4,
+              "confidence": 12
+            }
+          },
+          {
+            "name": "Domestic Consumption Upgrade",
+            "description": "Expanding middle class, thriving domestic consumption market",
+            "effects": {
+              "gdp": 1.5,
+              "confidence": 10,
+              "unemployment": -0.5
+            }
+          },
+          {
+            "name": "Discovered New Deposits",
+            "description": "Discovered Large Iron Ore and Rare Earth Deposits",
+            "effects": {
+              "gdp": 1.7,
+              "confidence": 12
+            }
+          }
+        ],
+        "bad": [
+          {
+            "name": "Government corruption intensifies.",
+            "description": "Top-level corruption scandal exposed, political trust plummets.",
+            "effects": {
+              "confidence": -25,
+              "gdp": -1.5
+            }
+          },
+          {
+            "name": "Cartel Syndicate Issues Escalate",
+            "description": "Drug Cartel Expansion, Deteriorating Social Order",
+            "effects": {
+              "confidence": -20,
+              "gdp": -1.2,
+              "unemployment": 0.5
+            }
+          },
+          {
+            "name": "Deforestation leading to climate issues",
+            "description": "Massive deforestation of the Amazon rainforest leads to international sanctions",
+            "effects": {
+              "gdp": -1.8,
+              "confidence": -15
+            },
+            "globalEffects": {
+              "confidence": -3
+            }
+          },
+          {
+            "name": "Commodity Prices Declined",
+            "description": "Plummeting Prices of Major Export Commodities like Iron Ore and Soybeans",
+            "effects": {
+              "gdp": -2.5,
+              "confidence": -18,
+              "deficit": 2.0
+            }
+          },
+          {
+            "name": "Foreign Lab Invents Synthetic Coffee",
+            "description": "Synthetic coffee technology disrupting traditional coffee cultivation",
+            "effects": {
+              "gdp": -1.3,
+              "confidence": -10,
+              "unemployment": 0.8
+            }
+          },
+          {
+            "name": "Soybeans suffering from massive disease outbreak",
+            "description": "Soybean Crops Ravaged by Pests, Plummeting Yields",
+            "effects": {
+              "gdp": -1.6,
+              "confidence": -12,
+              "inflation": 1.5
+            }
+          },
+          {
+            "name": "Currency Crisis",
+            "description": "Real Plummets, Triggering Hyperinflation",
+            "effects": {
+              "gdp": -2.0,
+              "confidence": -20,
+              "inflation": 3.0
+            }
+          },
+          {
+            "name": "Drought Impacting Agriculture",
+            "description": "Severe Drought Impacting Agricultural Production and Hydroelectric Power",
+            "effects": {
+              "gdp": -1.8,
+              "confidence": -15,
+              "inflation": 1.2
+            }
+          },
+          {
+            "name": "Unrest in Urban Slums",
+            "description": "Large-scale social unrest caused by economic inequality",
+            "effects": {
+              "confidence": -22,
+              "gdp": -1.4
+            }
+          },
+          {
+            "name": "Sovereign Debt Crisis",
+            "description": "Heavily burdened by foreign debt, facing the risk of debt default",
+            "effects": {
+              "confidence": -25,
+              "gdp": -2.2,
+              "deficit": 3.0
+            }
+          }
+        ]
+      }
+    }
+  }
+}
